@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: compassionate-gopal-09fb8e0066-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: compassionate-gopal-09fb8e0066
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
